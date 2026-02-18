@@ -1,4 +1,7 @@
 {
   "name": "CustomDesign",
-  "displayName": "CustomDesign"
+  "displayName": "CustomDesign",
+  "plugins": [
+    "expo-asset"
+  ]
 }
